@@ -3,7 +3,7 @@ name: test workflows
 on: 
   push:
     branches:
-      - man
+      - pk2
 jobs:
   build:
     runs-on: ubuntu-latest
